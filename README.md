@@ -1,0 +1,2 @@
+# pensamento-computacionais
+sobre tecnologia
